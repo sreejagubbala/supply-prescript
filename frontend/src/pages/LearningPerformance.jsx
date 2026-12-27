@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { Brain, TrendingUp, TrendingDown, RefreshCw, CheckCircle, HelpCircle, Target, Zap } from 'lucide-react'
 
-const API_BASE_URL = 'http://localhost:8000/api'
+import { API_BASE_URL } from '../api/config'
 
 // Mock data — used until Member 1/3 ship the real retraining/learning APIs.
 const mockAccuracyTrend = [

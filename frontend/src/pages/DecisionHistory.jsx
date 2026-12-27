@@ -18,8 +18,10 @@ import {
 // Decision History
 // ============================================================
 
-const API_URL = "http://127.0.0.1:8000/api/outcomes/";
-const DECISIONS_API_URL = "http://127.0.0.1:8000/api/decisions/";
+import { API_BASE_URL } from "../api/config";
+
+const API_URL = `${API_BASE_URL}/outcomes/`;
+const DECISIONS_API_URL = `${API_BASE_URL}/decisions/`;
 
 // ------------------------------------------------------------
 // Helper functions

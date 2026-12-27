@@ -74,9 +74,18 @@ app = FastAPI(
 # CORS
 # ============================================================
 
+import os
+
+# Deployed frontend origins come from ALLOWED_ORIGINS (comma separated).
 origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
+]
+
+origins += [
+    origin.strip()
+    for origin in os.getenv("ALLOWED_ORIGINS", "").split(",")
+    if origin.strip()
 ]
 
 
