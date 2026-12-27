@@ -83,7 +83,7 @@ origins = [
 ]
 
 origins += [
-    origin.strip()
+    origin.strip().rstrip("/")
     for origin in os.getenv("ALLOWED_ORIGINS", "").split(",")
     if origin.strip()
 ]
