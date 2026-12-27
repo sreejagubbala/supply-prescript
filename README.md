@@ -1,7 +1,3 @@
-# supply-prescript
-Download the DataCo Supply Chain dataset from Kaggle and save
-DataCoSupplyChainDataset.csv in data/raw/.
-
 # Supply Prescript
 
 ## Closed-Loop Prescriptive Analytics for Supply Chain Operations
@@ -405,7 +401,7 @@ FastAPI
 
 ## 12. Data
 
-The project uses shipment-related data containing fields such as:
+The project uses the DataCo Smart Supply Chain dataset (Kaggle). Download `DataCoSupplyChainDataset.csv` and save it in `data/raw/`. The data contains fields such as:
 
 ```text
 Shipment_ID
